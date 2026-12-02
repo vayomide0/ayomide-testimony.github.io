@@ -284,3 +284,36 @@ This page provides further analysis of product and customer performance, includi
 
 The interactive dashboard allows users to explore the results and identify patterns that can support business decisions.
 
+## 11. Business Recommendations
+
+Based on the findings from the Excel, SQL, and Power BI analyses, the following recommendations are proposed:
+
+1. **Strengthen Market Performance:** Maintain strong performance in APAC while investigating opportunities to improve revenue in lower-performing markets, particularly Canada and Africa.
+
+2. **Improve Furniture Profitability:** Review Furniture pricing, sourcing costs, and discount practices to identify opportunities to improve its relatively low profit contribution.
+
+3. **Monitor Discount Strategies:** Evaluate discount policies, especially in Office Supplies, to ensure promotions contribute positively to business performance.
+
+4. **Investigate Loss-Making Products:** Review products and orders generating negative profit to identify possible pricing, cost, or discount-related issues.
+
+5. **Review Shipping Performance:** Maintain the reliability of Standard Class shipping while monitoring delivery performance and shipping costs.
+
+6. **Improve Customer and Product Strategies:** Use customer and product performance insights to support customer retention, cross-selling, and inventory planning.
+
+7. **Prepare for Seasonal Demand:** Plan inventory and promotional activities ahead of the stronger fourth-quarter sales period, particularly November and December.
+
+## 12. Conclusion
+
+This project demonstrated how data analytics tools can be used to transform raw e-commerce data into meaningful business insights.
+
+Using Microsoft Excel, SQL, and Power BI, the project covered data cleaning, exploratory data analysis, business querying, data visualisation, and the interpretation of business performance.
+
+The analysis revealed important patterns in market revenue, product profitability, discount strategies, shipping methods, customer activity, and monthly sales trends.
+
+The project also highlighted areas requiring business attention, including improving Furniture profitability, monitoring discount practices, investigating loss-making transactions, and strengthening performance in lower-revenue markets.
+
+Overall, the project strengthened my practical skills in data cleaning, Excel analysis, SQL querying, dashboard development, and communicating data-driven findings.
+It also demonstrated the importance of using data to support informed business decisions.
+
+
+
