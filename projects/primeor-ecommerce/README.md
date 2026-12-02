@@ -180,8 +180,10 @@ The market revenue analysis showed the following results:
 | Africa | $783,261 |
 | Canada | $66,332 |
 
-![Revenue by Market](market_revenue.png)
 **Key Insight:** APAC recorded the highest revenue, while Canada recorded the lowest revenue among the markets analysed.
+
+![Revenue by Market](market_revenue.png)
+** MARKET REVENUE.
 
 ### 9.2 Profitability by Product Category
 
