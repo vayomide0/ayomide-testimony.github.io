@@ -158,6 +158,8 @@ The following analyses were carried out:
 
 The analysis provided an overview of the company's sales and profitability. It also helped identify differences in regional performance, category contributions, and monthly sales patterns.
 
+These findings provided a foundation for the more detailed SQL analysis and Power BI dashboard development.
+
 ## 9. SQL Analysis and Business Insights
 
 SQL was used to investigate the cleaned e-commerce dataset and answer business questions relating to market performance, product profitability, customer activity, discounts, shipping methods, and sales trends.
@@ -247,6 +249,38 @@ The SQL analysis identified APAC as the leading revenue market, Technology as th
 
 These findings provided useful information for evaluating business performance and developing recommendations for improved profitability and sales management.
 
+## 10. Power BI Dashboard Development
 
-These findings provided a foundation for the more detailed SQL analysis and Power BI dashboard development.
+Microsoft Power BI was used to transform the analysed dataset into an interactive dashboard. The dashboard was designed to provide a visual overview of business performance and make important trends easier to understand.
+
+The dashboard was organised into three main pages:
+
+### 10.1 Executive Overview
+
+This page provides a summary of the business's overall performance through key performance indicators, including:
+
+- Total Sales
+- Total Profit
+- Total Orders
+- Average Discount
+
+### 10.2 Sales Analysis
+
+This page focuses on sales performance across different business dimensions, including:
+
+- Sales by region and market
+- Monthly sales trends
+- Sales by product category
+- Sales performance comparisons
+
+### 10.3 Product and Customer Insights
+
+This page provides further analysis of product and customer performance, including:
+
+- Product profitability
+- Customer performance
+- Profit by sub-category
+- Sales and profit by customer segment
+
+The interactive dashboard allows users to explore the results and identify patterns that can support business decisions.
 
