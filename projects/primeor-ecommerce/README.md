@@ -274,6 +274,11 @@ This page provides a summary of the business's overall performance through key p
 - Total Profit
 - Total Orders
 - Average Discount
+### Dashboard Screenshots
+
+#### 1. Executive Overview
+![Executive Overview](power-bi/executive-overview.png)
+
 
 ### 10.2 Sales Analysis
 
@@ -284,6 +289,9 @@ This page focuses on sales performance across different business dimensions, inc
 - Sales by product category
 - Sales performance comparisons
 
+#### 2. Sales Analysis
+![Sales Analysis](power-bi/sales-analysis.png)
+
 ### 10.3 Product and Customer Insights
 
 This page provides further analysis of product and customer performance, including:
@@ -292,6 +300,9 @@ This page provides further analysis of product and customer performance, includi
 - Customer performance
 - Profit by sub-category
 - Sales and profit by customer segment
+
+  #### 3. Product & Customer Insights
+![Product and Customer Insights](power-bi/product-customer-insights.png)
 
 The interactive dashboard allows users to explore the results and identify patterns that can support business decisions.
 
