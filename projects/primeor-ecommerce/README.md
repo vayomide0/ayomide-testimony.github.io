@@ -61,7 +61,22 @@ flowchart TD
     E --> F["Business Insights"]
     F --> G["Recommendations"]
 ```
+## 4. Project Aim and Objectives
 
+### 4.1 Project Aim
+
+The aim of this project was to analyse an e-commerce sales dataset using Microsoft Excel, SQL, and Power BI to evaluate business performance, identify sales and profit trends, and generate actionable insights that could support better business decisions.
+
+### 4.2 Project Objectives
+
+The specific objectives were to:
+
+1. Clean and prepare the raw dataset by identifying duplicates, missing values, inconsistent text entries, and incorrect data formats.
+2. Perform exploratory data analysis using Microsoft Excel to understand sales, profit, discounts, and order performance.
+3. Use SQL queries to investigate business performance across markets, regions, product categories, customers, and shipping methods.
+4. Develop an interactive Power BI dashboard to present key performance indicators and business trends.
+5. Identify profitable products, underperforming areas, and potential business improvement opportunities.
+6. Provide data-driven recommendations to support sales growth and profitability.
 
 
 The project therefore used data analytics techniques to convert the available transactional data into useful information that could support business understanding and decision-making.
