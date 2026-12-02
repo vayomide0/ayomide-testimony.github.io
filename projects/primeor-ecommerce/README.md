@@ -50,6 +50,8 @@ The major analytical challenges addressed in this project included:
 5. Evaluating monthly sales trends and shipping method usage.
 6. Presenting the results in a clear and interactive dashboard.
 
+The project therefore used data analytics techniques to convert the available transactional data into useful information that could support business understanding and decision-making.
+
 ## Project Workflow
 
 ```mermaid
@@ -78,5 +80,173 @@ The specific objectives were to:
 5. Identify profitable products, underperforming areas, and potential business improvement opportunities.
 6. Provide data-driven recommendations to support sales growth and profitability.
 
+## 5. Dataset Description
 
-The project therefore used data analytics techniques to convert the available transactional data into useful information that could support business understanding and decision-making.
+The project used an e-commerce sales dataset containing information about customer orders, products, sales transactions, discounts, profits, shipping methods, and geographical markets.
+
+The original dataset contained **51,325 records**. Following data cleaning, **51,257 records** were retained for analysis.
+
+The dataset provided the information needed to examine sales performance, profitability, customer purchasing patterns, product performance, and market contribution.
+
+## 6. Tools and Technologies
+
+The following tools were used throughout the project:
+
+### Microsoft Excel
+Used for data cleaning, data preparation, exploratory analysis, calculations, and pivot table analysis.
+
+### SQL
+Used to query the cleaned dataset, aggregate business information, rank products and customers, and identify important business trends.
+
+### Microsoft Power BI
+Used to develop interactive dashboards and visualise key performance indicators, sales trends, product performance, and customer insights.
+
+## 7. Data Cleaning and Preparation
+
+Data cleaning was performed using Microsoft Excel to improve the quality, consistency, and reliability of the dataset before analysis.
+
+The following operations were carried out:
+
+1. **Duplicate Removal:** Identified and removed 54 duplicate records from the original dataset.
+2. **Missing Values:** Identified records with missing values. A total of 14 records with missing profit values were removed.
+3. **Unknown Customer Names:** Missing customer names were retained and represented as "Unknown" rather than deleting those records.
+4. **Text Standardisation:** Reviewed inconsistent text entries and standardised values where necessary.
+5. **Date and Numerical Validation:** Checked date formats and numerical fields to ensure they were suitable for analysis.
+6. **Formatting:** Removed unnecessary spaces and corrected formatting inconsistencies.
+
+### Data Cleaning Summary
+
+| Description | Number of Records |
+|---|---:|
+| Original dataset | 51,325 |
+| Duplicate records removed | 54 |
+| Records with missing profit removed | 14 |
+| Final cleaned dataset | 51,257 |
+
+The cleaned dataset was then used for exploratory analysis, SQL querying, and Power BI dashboard development.
+
+## 8. Exploratory Data Analysis (Excel)
+
+After cleaning the dataset, Microsoft Excel was used to explore the data and understand the overall business performance.
+
+The analysis focused on key performance indicators (KPIs), sales distribution, profitability, product performance, and regional trends.
+
+### 8.1 Key Performance Indicators (KPIs)
+
+The following KPIs were calculated from the cleaned dataset:
+
+| Key Performance Indicator | Result |
+|---|---:|
+| Total Sales | $12,632,373 |
+| Total Profit | $1,467,497.61 |
+| Average Discount | 14.29% |
+| Total Orders | 25,026 |
+
+### 8.2 Excel Analysis Performed
+
+The following analyses were carried out:
+
+- Calculated total sales and total profit to measure overall business performance.
+- Calculated the average discount to understand the level of discounts offered.
+- Identified the top five products by sales and products generating losses.
+- Compared sales performance across different regions.
+- Examined profit contribution across product categories.
+- Used Pivot Tables and Pivot Charts to summarise and visualise business performance.
+- Analysed monthly sales trends to identify changes in sales over time.
+
+### 8.3 Excel Findings
+
+The analysis provided an overview of the company's sales and profitability. It also helped identify differences in regional performance, category contributions, and monthly sales patterns.
+
+## 9. SQL Analysis and Business Insights
+
+SQL was used to investigate the cleaned e-commerce dataset and answer business questions relating to market performance, product profitability, customer activity, discounts, shipping methods, and sales trends.
+
+The analysis involved filtering, grouping, aggregating, and sorting records to identify important business patterns.
+
+### 9.1 Market Performance
+
+The market revenue analysis showed the following results:
+
+| Market | Revenue (USD) |
+|---|---:|
+| APAC | $3,581,361 |
+| EU | $2,936,867 |
+| US | $2,295,756 |
+| LATAM | $2,163,876 |
+| EMEA | $804,920 |
+| Africa | $783,261 |
+| Canada | $66,332 |
+
+**Key Insight:** APAC recorded the highest revenue, while Canada recorded the lowest revenue among the markets analysed.
+
+### 9.2 Profitability by Product Category
+
+The analysis compared the total profit generated by the three major product categories.
+
+| Category | Total Profit (USD) |
+|---|---:|
+| Technology | $663,200.67 |
+| Office Supplies | $518,171.50 |
+| Furniture | $286,124.72 |
+
+**Key Insight:** Technology generated the highest profit, while Furniture recorded the lowest profit contribution.
+
+### 9.3 Shipping Mode Analysis
+
+The shipping analysis examined the frequency of shipping methods and their associated sales.
+
+| Shipping Mode | Reported Count | Sales (USD) |
+|---|---:|---:|
+| Standard Class | 30,756 | $7,572,586 |
+| Second Class | 10,301 | $2,562,465 |
+| First Class | 7,503 | $1,830,573 |
+| Same Day | 2,697 | $666,749 |
+
+**Key Insight:** Standard Class was the most frequently recorded shipping method and accounted for the highest reported sales.
+
+### 9.4 Top Performing Products
+
+The product profitability analysis identified products generating the highest profit.
+
+| Product | Profit (USD) |
+|---|---:|
+| Canon Imageclass 2200 Advanced Copier | $25,199.94 |
+| Cisco Smart Phone, Full Size | $17,238.52 |
+| Motorola Smart Phone, Full Size | $17,027.14 |
+
+**Key Insight:** The Canon Imageclass 2200 Advanced Copier recorded the highest reported profit among the products highlighted.
+
+### 9.5 Discount Analysis
+
+The category discount analysis showed that Office Supplies had the highest average discount, at approximately 12%.
+
+**Key Insight:** Discount levels should be monitored to ensure promotional pricing supports sales without unnecessarily reducing profitability.
+
+### 9.6 Loss-Making Orders
+
+SQL was also used to identify orders and products associated with negative profit.
+
+One of the major findings was:
+
+- **Order ID:** CA-2013-108196
+- **Product:** Cubify Cubex 3D Printer Double Head Print
+- **Reported Loss:** -$6,599.98
+
+**Key Insight:** Identifying loss-making transactions can help the business investigate pricing, discounting, and product costs.
+
+### 9.7 Monthly Sales Trend
+
+The monthly sales analysis examined changes in sales performance over time.
+
+**Key Insight:** Sales generally increased toward the end of the year, with stronger performance during the fourth quarter, particularly November and December.
+
+### 9.8 Summary of SQL Findings
+
+The SQL analysis identified APAC as the leading revenue market, Technology as the most profitable product category, Standard Class as the most frequently recorded shipping method, and Office Supplies as the category with the highest average discount.
+
+These findings provided useful information for evaluating business performance and developing recommendations for improved profitability and sales management.
+
+
+These findings provided a foundation for the more detailed SQL analysis and Power BI dashboard development.
+
