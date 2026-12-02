@@ -339,7 +339,13 @@ It also demonstrated the importance of using data to support informed business d
 
 
 
+## Key Project Outcomes
 
+- Cleaned and prepared 51,257 e-commerce records.
+- Analysed sales and profitability using Excel.
+- Used SQL to investigate business performance and identify key insights.
+- Developed a three-page Power BI dashboard.
+- Provided recommendations to support business decision-making.
 
 
 ## Project Files and Resources
